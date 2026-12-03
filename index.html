@@ -2,147 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>ChessForge: Free Chess Game Review</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chess Training That Picks Your Next Step | ChessForge</title>
-<meta name="description" content="Answer five questions and ChessForge builds your repertoire, then decides what you study next. Every line and position checked against Stockfish.">
-<link rel="canonical" href="https://chessforge.org/">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#06090f">
-<meta name="author" content="ChessForge">
-<meta property="og:site_name" content="ChessForge">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="ChessForge — Openings, Middlegames and Endgames, One Step at a Time">
-<meta property="og:description" content="Five questions and your repertoire is built. After that it decides what you study next, and everything you learn comes back before you forget it.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://chessforge.org/">
-<meta property="og:image" content="https://chessforge.org/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ChessForge — openings, middlegames and endgames, one step at a time">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ChessForge — Openings, Middlegames and Endgames, One Step at a Time">
-<meta name="twitter:description" content="Five questions and your repertoire is built. After that it decides what you study next, and everything you learn comes back before you forget it.">
-<meta name="twitter:image" content="https://chessforge.org/og.png">
-<meta name="twitter:image:alt" content="ChessForge — openings, middlegames and endgames, one step at a time">
-
-<!-- The FAQPage entry that used to live here has been removed WITH the FAQ
-     section. Structured data describing questions that are not on the page is
-     exactly the case Google's policy calls out, and it risks a manual action
-     against the whole site rather than merely losing the rich result. The
-     pricing below stays because it is still true and still what Stripe
-     charges. -->
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chessforge.org/#org","name":"ChessForge","url":"https://chessforge.org/","logo":"https://chessforge.org/favicon.svg","email":"chessforgesupport@gmail.com","description":"Chess training that assigns the next step: openings, middlegames and endgames, one at a time, every line checked against Stockfish."},{"@type":"WebSite","@id":"https://chessforge.org/#site","url":"https://chessforge.org/","name":"ChessForge","publisher":{"@id":"https://chessforge.org/#org"},"inLanguage":"en"},{"@type":"SoftwareApplication","@id":"https://chessforge.org/#app","name":"ChessForge","applicationCategory":"GameApplication","applicationSubCategory":"Chess training","operatingSystem":"Web browser","url":"https://app.chessforge.org","publisher":{"@id":"https://chessforge.org/#org"},"description":"Openings, middlegames and endgames, one assigned step at a time. Every line, position and endgame result is verified against Stockfish before it ships, and everything you practise returns on a spaced schedule before you forget it.","featureList":["One assigned step at a time \u2014 no menu to choose from","14 opening lines, move by move, with the reason under each move","252 answers for when your opponent leaves the book","75 middlegame positions, each from a different game, worked through one five-step checklist","A ladder of 32 endgame lessons, each a fixed method learned step by step and played against a defence that fights back","11 opening traps, each still a good move if he declines","Spaced review that returns each item before you forget it","Every line and result verified against Stockfish"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"CAD","description":"One opening with six off-book replies, five middlegame positions and four endgames, kept forever with no card.","availability":"https://schema.org/InStock","url":"https://app.chessforge.org"},{"@type":"Offer","name":"Grandmaster","price":"4.99","priceCurrency":"CAD","description":"All 14 openings and all 252 off-book replies, all 75 middlegame positions, all 32 endgame lessons, every opening trap, and spaced review across the three. $29.99 CAD a year saves 50%. Three-day free trial.","availability":"https://schema.org/InStock","url":"https://app.chessforge.org"}]}]}</script>
-<link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="static/fonts.css">
-<link rel="stylesheet" href="v4.css">
+<meta name="description" content="ChessForge has moved to app.chessforge.org: free chess game review for chess.com and lichess.">
+<!-- ChessForge is the app now; there is no separate landing page. An instant
+     meta refresh is read by search engines as a permanent redirect, and the
+     canonical names the one page that should rank. -->
+<link rel="canonical" href="https://app.chessforge.org/">
+<meta http-equiv="refresh" content="0; url=https://app.chessforge.org/">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>location.replace('https://app.chessforge.org/' + location.search + location.hash);</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#141517;color:#ececea;font:16px system-ui,sans-serif}a{color:#ececea}</style>
 </head>
-<body>
-
-<!-- \u2550\u2550\u2550 THE WHOLE PAGE \u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550
-     There is no nav, no feature grid, no pricing section and no FAQ. The page
-     is the questionnaire -- the same questions the app asks at sign-up, with
-     the same bands and the same openings, filtered by band the same way. Answer
-     them and you are handed to the app with the answers attached.
-
-     The only thing underneath is a single line of legal links, which is not a
-     section: the Terms and Privacy documents have to be reachable from a page
-     that sends people to a paid product, and the modals were already written.
-     The chess-piece and Stockfish notices are NOT needed here any more, because
-     this page no longer draws a board -- they live in the app, which does. -->
-<!-- The cursor drags smoke across the page. Decorative and nothing else, so
-     it is aria-hidden and pointer-events:none; see haze.js, which refuses to
-     start on a touch screen or under prefers-reduced-motion. -->
-<canvas class="haze" id="haze" aria-hidden="true"></canvas>
-
-<main class="ask" id="main">
-  <div class="ask-in">
-    <a class="ask-brand" href="/" aria-label="ChessForge">
-      <img src="logo.svg" alt="" width="30" height="30" aria-hidden="true">
-      <span>ChessForge</span>
-    </a>
-
-    <!-- The page shows the question and nothing above it. The heading is still
-         here for a screen reader and for search, because a page with no H1 is
-         a page with no stated subject -- it is just not drawn. -->
-    <h1 class="sr">Chess training that decides what you study next</h1>
-
-    <!-- Shown instead of the questions when this browser has finished them
-         before. It says "on this browser" and not "welcome back" on purpose:
-         all that is actually known is what is in this browser's storage, which
-         is not the same as the person being signed in, and claiming otherwise
-         would be wrong the first time somebody shares a laptop. -->
-    <!-- Somebody who has already set this up on this browser does not need to
-         be shown their own answers back, and does not need the questions
-         again. They need the way in, and to be told that the questions are not
-         the front door for them any more. -->
-    <div class="back" id="back" hidden>
-      <p class="back-k">You have already set this up</p>
-      <a class="back-go" id="backGo" href="https://app.chessforge.org/?auth=login">Continue to the app</a>
-      <p class="back-tip">Next time you can go straight to
-        <b>app.chessforge.org</b> instead of this page.</p>
-    </div>
-
-    <!-- every question is appended here, one at a time -->
-    <div class="ask-feed" id="askFeed"></div>
-  </div>
-
-  <!-- The hand-off. Shown once the last question is answered: it reads the
-       answers back while it builds, then sends you to the app with them. The
-       link is always visible and always real, so this never traps anyone whose
-       redirect is blocked. -->
-  <div class="go" id="go" hidden>
-    <div class="go-in">
-      <p class="go-k" id="goK">Building your repertoire</p>
-      <ol class="go-rows" id="goRows"></ol>
-      <div class="go-bar" aria-hidden="true"><i id="goBar"></i></div>
-      <p class="go-note" id="goNote">Taking you to the app, where you can save it.</p>
-      <a class="go-link" id="goLink" href="https://app.chessforge.org">Go now &rarr;</a>
-    </div>
-  </div>
-</main>
-
-<footer class="foot">
-  <p>&copy; <span id="year">2026</span> ChessForge</p>
-  <nav aria-label="Legal">
-    <!-- The big Log in button in the corner is gone: anybody who has answered
-         these questions before is met by "You have already set this up" and a
-         button straight into the app, so the corner was asking a question the
-         page had already answered. This stays, quietly, because somebody with
-         an account on a NEW browser has nothing remembered here and would
-         otherwise have no route in at all. It is a link, not a signed-in
-         state -- separate origins, the app's cookie does not reach here. -->
-    <a class="foot-login" href="https://app.chessforge.org/?auth=login">Log in</a>
-    <button type="button" data-legal="terms">Terms</button>
-    <button type="button" data-legal="privacy">Privacy</button>
-    <button type="button" data-legal="attribution">Attribution</button>
-    <a href="mailto:chessforgesupport@gmail.com">Contact</a>
-  </nav>
-</footer>
-
-<div class="modal" id="lg-terms" hidden><div class="modal-in"><button class="modal-x" data-close aria-label="Close">&times;</button>
-  <h2>Terms of Service</h2><p>ChessForge is a chess coaching service. Use it lawfully and do not
-  abuse, scrape or resell it. Subscriptions renew monthly until cancelled; cancel any time from
-  your account menu and access continues to the end of the period already paid for. Provided as
-  is, without warranty. A plain-language summary, not legal advice.</p></div></div>
-<div class="modal" id="lg-privacy" hidden><div class="modal-in"><button class="modal-x" data-close aria-label="Close">&times;</button>
-  <h2>Privacy Policy</h2><p>We store your account, the games you play here, and the games you
-  choose to import. Payments go through Stripe; we never see your card. We do not sell your data.
-  Email is transactional only &mdash; password resets and subscription notices. There is no
-  marketing list and nothing to unsubscribe from. Ask for deletion any time, or export
-  everything we hold, from your account. A plain-language summary, not legal advice.</p></div></div>
-<div class="modal" id="lg-attribution" hidden><div class="modal-in"><button class="modal-x" data-close aria-label="Close">&times;</button>
-  <h2>Attribution</h2>
-  <h3>Chess pieces</h3><p>The pieces are the work of <b>Colin M.L. Burnett</b>, used under the
-  3-clause BSD Licence. The originals are on Wikimedia Commons under a choice of licences
-  (GFDL 1.2+, CC BY-SA 3.0, GPL v2/v3 and 3-clause BSD); ChessForge uses them under the BSD
-  terms. The only change is a <code>viewBox</code> so the artwork scales. The full licence ships
-  at <a href="pieces/LICENSE.txt">pieces/LICENSE.txt</a>.</p>
-  <h3>Engine</h3><p>Analysis is by <b>Stockfish</b>, free software under the GNU GPL v3, running
-  as a separate program on our server.</p>
-  <h3>Chess logic</h3><p><b>chess.js</b> (BSD) in the browser, <b>python-chess</b> (GPL v3) on
-  the server.</p></div></div>
-
-<script src="v4.js" defer></script>
-<script src="haze.js?v=7" defer></script>
-</body>
+<body><p>ChessForge is at <a href="https://app.chessforge.org/">app.chessforge.org</a>.</p></body>
 </html>
